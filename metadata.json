@@ -1,0 +1,6 @@
+{
+  "name": "MultiMongo AI",
+  "description": "Multilingual voice-to-MongoDB dashboard supporting Tamil, Hindi, Telugu, Malayalam, and English with translation, generated query code, real database output, and saved history.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

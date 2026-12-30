@@ -1,0 +1,111 @@
+[
+  {
+    "id": "log_1798646692551",
+    "prompt": "கார்டியாலஜி பிரிவில் உள்ள நோயாளிகளின் பட்டியலைக் காட்டு",
+    "detectedLanguage": "Tamil",
+    "englishTranslation": "Show the list of patients in the Cardiology department.",
+    "plainSummary": "Here is the list of patients in the Cardiology department, showing their details sorted by their most recent visit.",
+    "nativeSummary": "கார்டியாலஜி பிரிவில் உள்ள நோயாளிகளின் பட்டியல் இங்கே கொடுக்கப்பட்டுள்ளது. இதில் அவர்களின் சமீபத்திய வருகையின் அடிப்படையில் விவரங்கள் வரிசைப்படுத்தப்பட்டுள்ளன.",
+    "mongoCode": "db.getSiblingDB(\"healthcare_records\").patients.find({ \"department\": \"Cardiology\" }, { \"_id\": 1, \"full_name\": 1, \"department\": 1, \"insurance_tier\": 1, \"age\": 1, \"last_visit\": 1 }).sort({ \"last_visit\": -1 }).limit(10)",
+    "results": [
+      {
+        "_id": "pat_4012",
+        "full_name": "Amara Okafor",
+        "department": "Cardiology",
+        "insurance_tier": "PPO",
+        "age": 52,
+        "last_visit": "2026-12-20"
+      }
+    ],
+    "database": "healthcare_records",
+    "collection": "patients",
+    "model": "MultiMongo Pro",
+    "timestamp": "04:04 PM",
+    "latencyMs": 4200,
+    "matchedRows": 1,
+    "status": "Succeeded"
+  },
+  {
+    "id": "log_1",
+    "prompt": "Show the top customers sorted by lifetime spend with order counts",
+    "database": "ecommerce_prod",
+    "collection": "customers",
+    "timestamp": "10 mins ago",
+    "latencyMs": 142,
+    "matchedRows": 4,
+    "status": "Succeeded"
+  },
+  {
+    "id": "log_2",
+    "prompt": "List all high-priority support tickets that are not yet resolved",
+    "database": "support_archive",
+    "collection": "tickets",
+    "timestamp": "28 mins ago",
+    "latencyMs": 88,
+    "matchedRows": 2,
+    "status": "Succeeded"
+  },
+  {
+    "id": "log_3",
+    "prompt": "Calculate total order revenue and average order value by region",
+    "database": "ecommerce_prod",
+    "collection": "orders",
+    "timestamp": "1 hour ago",
+    "latencyMs": 196,
+    "matchedRows": 3,
+    "status": "Succeeded"
+  },
+  {
+    "id": "log_4",
+    "prompt": "Join customer accounts with open support tickets waiting over 12 hours",
+    "database": "support_archive",
+    "collection": "tickets",
+    "timestamp": "2 hours ago",
+    "latencyMs": 314,
+    "matchedRows": 1,
+    "status": "Needs Review"
+  },
+  {
+    "id": "log_5",
+    "prompt": "Find hardware and accessory products whose stock is below their reorder threshold",
+    "database": "ecommerce_prod",
+    "collection": "products",
+    "timestamp": "3 hours ago",
+    "latencyMs": 74,
+    "matchedRows": 2,
+    "status": "Succeeded"
+  },
+  {
+    "id": "log_6",
+    "prompt": "Summarize analytics events by event type and average duration",
+    "database": "analytics_warehouse",
+    "collection": "events",
+    "model": "MultiMongo Fast",
+    "timestamp": "5 hours ago",
+    "latencyMs": 163,
+    "matchedRows": 4,
+    "status": "Succeeded"
+  },
+  {
+    "id": "log_7",
+    "prompt": "Show flagged transactions with risk score above 0.7 sorted highest first",
+    "database": "fintech_ledger",
+    "collection": "transactions",
+    "model": "MultiMongo Pro",
+    "timestamp": "6 hours ago",
+    "latencyMs": 94,
+    "matchedRows": 1,
+    "status": "Succeeded"
+  },
+  {
+    "id": "log_8",
+    "prompt": "List patients assigned to Cardiology or Neurology departments",
+    "database": "healthcare_records",
+    "collection": "patients",
+    "model": "Standard Query",
+    "timestamp": "1 day ago",
+    "latencyMs": 108,
+    "matchedRows": 2,
+    "status": "Succeeded"
+  }
+]
